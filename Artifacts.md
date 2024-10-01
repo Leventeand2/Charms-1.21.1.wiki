@@ -25,6 +25,13 @@
 
 ![Binding of Serenity crafting recipe](https://github.com/user-attachments/assets/532ac035-e68b-4216-ba9e-b333885474d7)
 
+# Artifacts and their powers:
+* **Ruby Amulet**: This artifacts gives you 5 hearts.
+* **Raw Ruby Amulet**: Gives you Slow Falling when you wear it
+* **Ring**: Gives you 0.05% speed _(trust me it's enough)_
+* **Lapis Ring**: Gives you Conduit Power II if you wear it
+* **Binding of Serenity**: Gives you Resistance II if you wear it
+
 
 
 
