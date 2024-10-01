@@ -1,5 +1,4 @@
-# Welcome to the Charms 'n Relics mod's wiki!
-**All of the crafting recipes:**
+# All of the crafting recipes:
 * Raw Ruby:
 
 ![Raw Ruby crafting](https://github.com/user-attachments/assets/4a950510-ec5c-4b50-a186-785c256b7977)
