@@ -1,8 +1,4 @@
 # All of the crafting recipes:
-* Raw Ruby:
-
-![Raw Ruby crafting](https://github.com/user-attachments/assets/4a950510-ec5c-4b50-a186-785c256b7977)
-
 * Ruby:
 
 ![Ruby Smelting Recipe](https://github.com/user-attachments/assets/68baee2e-8a38-4852-abe4-6e715f3fa431)
@@ -31,8 +27,3 @@
 * **Ring**: Gives you 0.05% speed _(trust me it's enough)_
 * **Lapis Ring**: Gives you Conduit Power II if you wear it
 * **Binding of Serenity**: Gives you Resistance II if you wear it
-
-
-
-
-
